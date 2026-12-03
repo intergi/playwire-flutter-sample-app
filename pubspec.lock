@@ -164,10 +164,10 @@ packages:
     dependency: "direct main"
     description:
       name: playwire_flutter
-      sha256: "306f22503c02e6b3b0795ff2eeb822ee5901aee8b482424a61c870f5f6abc425"
+      sha256: cf2fa275ffb693b1e1861e73fe6ffa13a43a917a0f9b12f67d349ff42e68bcbc
       url: "https://pub.dev"
     source: hosted
-    version: "13.2.0"
+    version: "13.3.0-alpha.1"
   plugin_platform_interface:
     dependency: transitive
     description:
